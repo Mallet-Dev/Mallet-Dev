@@ -2,7 +2,7 @@
 
 I'm the office manager at Mallet Tile Installation, a tile contractor in Ontario. I started writing software to fix problems in my own job: estimates took too long and call notes got lost. Our estimating and customer hub and the company website now run the business every day.
 
-I'm still learning, and I build with AI coding agents. To keep that work trustworthy, I put every project under version control, test it automatically, and write down what each tool can and cannot do.
+I'm still learning, and I build with AI coding agents. To keep that work trustworthy, I put every project under version control, test the main ones automatically, and write down what each tool can and cannot do.
 
 ## Public project
 
