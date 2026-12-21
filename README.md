@@ -12,7 +12,6 @@ I'm still learning, and I build with AI coding agents. To keep that work trustwo
 
 - An estimating and customer hub, with its backend, that prices tile jobs from room measurements (TypeScript).
 - A phone-first app for job information, still in development (TypeScript).
-- A searchable archive of business calls, used to find what a customer asked for (Python).
 - The company website and an architectural visualization site.
 - The agent workspace that coordinates all of this, with shared rules, routing and CI checks.
 
