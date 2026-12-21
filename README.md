@@ -1,46 +1,30 @@
-# Hi, I’m Taza 👋
+# Taza Alsammak
 
-I build practical automation systems, workflow tooling, and AI-assisted operations that save time and keep teams moving.
+I'm the office manager at Mallet Tile Installation, a tile contractor in Ontario. I started writing software to fix problems in my own job: estimates took too long and call notes got lost. Our estimating and customer hub and the company website now run the business every day.
 
-## What I do
+I'm still learning, and I build with AI coding agents. To keep that work trustworthy, I put every project under version control, test the main ones automatically, and write down what each tool can and cannot do.
 
-- Business automation and internal systems
-- n8n workflows and operational tooling
-- Airtable-driven data and process workflows
-- GitHub, MCP, and agent-based tooling
-- Lightweight systems that are easy to maintain
+## Public project
 
-## Featured public work
+- **[omni-resume](https://github.com/Mallet-Builds/omni-resume)**: one search across the session histories of several coding-agent tools (Claude Code, Codex, Hermes and others), with resume where each tool supports it. Built on [fast-resume](https://github.com/angristan/fast-resume). Work in progress. Python.
 
-- [omni-resume](https://github.com/Mallet-Builds/omni-resume) — Unified search and resume for coding-agent session history
-- [auto-dream](https://github.com/Mallet-Builds/auto-dream) — Background memory consolidation for AI agents
-- [omni-video-mcp](https://github.com/Mallet-Builds/omni-video-mcp) — MCP-based video editing pipeline for agent-driven workflows
-- [Mallet-Builds](https://github.com/Mallet-Builds) — public automation and tooling repos
+## Private work
 
-## What I’m building
+- An estimating and customer hub, with its backend, that prices tile jobs from room measurements (TypeScript).
+- A phone-first app for job information, still in development (TypeScript).
+- The company website and an architectural visualization site.
+- The agent workspace that coordinates all of this, with shared rules, routing and CI checks.
 
-I’m turning repeatable workspace work into polished public systems that are useful, credible, and low-touch.
+## How I work
 
-That includes:
-- A clean GitHub presence
-- Reusable automation patterns
-- Documented workflows others can adapt
-- Curated repos that show real outcomes
+- Each new product gets its own repository, and I am splitting the older ones out. The main product repositories run automated tests on every pull request, and I add them to the rest as each one grows.
+- Small, reviewable changes, each through a pull request.
+- Plain-language READMEs that say what works and what does not.
 
-## Current focus
+## Stack
 
-- Building a strong public profile
-- Improving automation around repeatable work
-- Keeping systems simple, reliable, and well-documented
-- Using agents to handle routine maintenance and suggestions
-
-## Principles
-
-- Clean structure over noise
-- Automation with guardrails
-- Practical outcomes over hype
-- Documentation that is actually reusable
+TypeScript, React, Vite, Deno, PostgreSQL, Python, SQLite, PHP (WordPress), Docker, GitHub Actions, MCP.
 
 ## Contact
 
-If you need to reach me, use the contact info on the relevant project or business profile.
+Business: [mallettile.ca](https://mallettile.ca)
