@@ -1,30 +1,25 @@
 # Taza Alsammak
 
-I'm the office manager at Mallet Tile Installation, a tile contractor in Ontario. I started writing software to fix problems in my own job: estimates took too long and call notes got lost. Our estimating and customer hub and the company website now run the business every day.
+Agentic developer in the Toronto area.
 
-I'm still learning, and I build with AI coding agents. To keep that work trustworthy, I put every project under version control, test the main ones automatically, and write down what each tool can and cannot do.
+I run teams of AI agents that build websites, pricing tools and business systems. I decide what gets built, set the rules and test the result. The agents write the code.
 
-## Public project
+It started with my own job at a tile company: estimates took too long.
 
-- **[omni-resume](https://github.com/Mallet-Builds/omni-resume)**: one search across the session histories of several coding-agent tools (Claude Code, Codex, Hermes and others), with resume where each tool supports it. Built on [fast-resume](https://github.com/angristan/fast-resume). Work in progress. Python.
+## What I direct
 
-## Private work
+- **Company website and price calculator.** Public at [mallettile.ca](https://mallettile.ca).
+- **Office system** for customers and estimates. Private. I use it in my own job.
+- **Agent workspace:** the shared rules and checks my agents work under. Private.
+- **[omni-resume](https://github.com/Mallet-Builds/omni-resume):** one search across the session histories of several coding agents. Public, unfinished, built on [fast-resume](https://github.com/angristan/fast-resume).
 
-- An estimating and customer hub, with its backend, that prices tile jobs from room measurements (TypeScript).
-- A phone-first app for job information, still in development (TypeScript).
-- The company website and an architectural visualization site.
-- The agent workspace that coordinates all of this, with shared rules, routing and CI checks.
+## How the work is checked
 
-## How I work
+- Changes to the private products go through pull requests.
+- The main products have automated tests.
+- A separate agent reviews riskier changes before they are merged.
+- READMEs say what works and what does not.
 
-- Each new product gets its own repository, and I am splitting the older ones out. The main product repositories run automated tests on every pull request, and I add them to the rest as each one grows.
-- Small, reviewable changes, each through a pull request.
-- Plain-language READMEs that say what works and what does not.
+## Work with me
 
-## Stack
-
-TypeScript, React, Vite, Deno, PostgreSQL, Python, SQLite, PHP (WordPress), Docker, GitHub Actions, MCP.
-
-## Contact
-
-Business: [mallettile.ca](https://mallettile.ca)
+I'm starting to offer websites, price calculators, automatic replies, search work and office tools to other contractors and trades.
