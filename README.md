@@ -11,11 +11,11 @@ It started with my own job at a tile company: estimates took too long.
 - **Company website and price calculator.** Public at [mallettile.ca](https://mallettile.ca).
 - **Office system** for customers and estimates. Private. I use it in my own job.
 - **Agent workspace:** the shared rules and checks my agents work under. Private.
-- **[omni-resume](https://github.com/Mallet-Builds/omni-resume):** one search across the session histories of several coding agents. Public, work in progress, built on [fast-resume](https://github.com/angristan/fast-resume).
+- **[omni-resume](https://github.com/Mallet-Builds/omni-resume):** one search across the session histories of several coding agents. Public, unfinished, built on [fast-resume](https://github.com/angristan/fast-resume).
 
 ## How the work is checked
 
-- Changes go through pull requests.
+- Changes to the private products go through pull requests.
 - The main products have automated tests.
 - A separate agent reviews riskier changes before they are merged.
 - READMEs say what works and what does not.
